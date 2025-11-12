@@ -1,5 +1,27 @@
 # React + TypeScript + Vite
 
+##Content
+Fundamentos de React, conceptos esenciales y testing:
+
+- Componentes
+- Estructura y nomenclatura
+- Hook - useState
+- CSS condicional
+- Módulos de css
+- Impresiones de variables
+- Props
+- Vitest
+- Vitest UI
+- Índice de cobertura
+- Describe y Test
+- Espías
+- Mock
+- Mock sobre componentes
+- Depuración en consola
+- Snapshots
+- Esperar argumentos específicos en funciones
+- Integración con Testing Library
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
